@@ -2,7 +2,7 @@
 
 **Technical Lead | Cloud, Automation & Solutions**
 
-I lead engineering work across cloud deployment, infrastructure automation and solution design. Some problems need the right existing tool and some need a new one built. I do both, and I sometimes work as a forward deployed engineer, close to the people who will use the result.
+I lead technical work across cloud deployment, infrastructure automation and solution design. I find the right tool for a problem, or build it when it doesn't exist. I also work as a forward deployed engineer when needed, helping customers get solutions running in their own environment.
 
 ## What I do
 
