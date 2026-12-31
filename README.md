@@ -1,20 +1,33 @@
 # Hi, I'm Mohsen 👋
 
-💻 SRE/Systems Engineer | Python | Cloud & Infrastructure
+**Engineering Lead | Cloud, Automation & Solutions**
 
-I build reliable, scalable, and secure systems across cloud and infrastructure environments. My focus is on troubleshooting complex issues, improving system reliability, and automating operations.
+I lead engineering work across cloud deployment, infrastructure automation and solution design. Some problems need the right existing tool and some need a new one built. I do both, and I sometimes work as a forward deployed engineer, close to the people who will use the result.
 
-## 🔧 What I Do
-- Debug and resolve production issues across distributed systems
-- Build automation to reduce manual effort and improve efficiency
-- Analyze root causes and prevent recurring incidents
-- Improve system performance, reliability, and observability
+## What I do
 
-## ⚙️ Technical Areas
-- Cloud & Kubernetes (deployment, upgrades, troubleshooting)
-- Virtualization & Multi-Cloud Infrastructure
-- Automation, Monitoring & System Reliability
-- Networking fundamentals
+- **Cloud deployment:** deploy, upgrade and troubleshoot Kubernetes and cloud infrastructure
+- **Automation:** replace manual operations with Python and Ansible, from bare-metal provisioning to health checks
+- **Solution engineering:** understand the problem, evaluate the options, then find or build what fits
+- **Forward deployed engineering:** work directly with users to get a solution running in their environment
+- **Reliability:** find root causes and stop incidents from coming back
 
-## 🚀 Projects
-- Experimental projects and tools (automation, scripts, system utilities)
+## Selected projects
+
+| Project | What it is |
+|---|---|
+| [StarlingX Cluster Health Check](https://github.com/mohsenshokrollahi/StarlingX-Cluster-Health-Check-Script) | Python tool that checks a StarlingX cluster over SSH (Ceph, Kubernetes, subclouds, system resources) and can save an HTML report |
+| [Private AI Platform on Kubernetes](https://github.com/mohsenshokrollahi/Private-AI-platform-running-on-Ubuntu-with-Kubernetes) | Guide to self-hosted LLMs on k3s with the NVIDIA GPU Operator, Ollama and Open WebUI |
+| [Ubuntu Deployment with PXE and Ansible](https://github.com/mohsenshokrollahi/Linux_Deployment_PXE_Ansible_auto) | Network boot and post-install configuration, designed for a 50-server rollout |
+| [VM Migration with virt-v2v and Ansible](https://github.com/mohsenshokrollahi/Virt-v2v-on-Ansible) | Playbook for moving a list of virtual machines from vCenter to KVM/libvirt |
+| [Ollama + Nginx Chat UI](https://github.com/mohsenshokrollahi/Ollama-Nginx-Web-Chat-UI-) | Guide to a lightweight, self-hosted chat interface with streaming responses |
+| [Kubernetes Troubleshooting Notes](https://github.com/mohsenshokrollahi/k8s-troubleshooting-notes) | `kubectl` reference for daily operations and incidents |
+
+## Tools I work with
+
+| Area | Tools |
+|---|---|
+| Cloud and containers | Kubernetes, k3s, StarlingX, Helm, Docker |
+| Automation | Python, Ansible, Bash, PXE |
+| Infrastructure | Linux (Ubuntu), KVM/libvirt, VMware vCenter, Ceph, Nginx |
+| Self-hosted AI | Ollama, Open WebUI, NVIDIA GPU Operator, retrieval-augmented generation (RAG) |
