@@ -16,6 +16,8 @@ I lead engineering work across cloud deployment, infrastructure automation and s
 
 | Project | What it is |
 |---|---|
+| [ai-preflight](https://github.com/mohsenshokrollahi/ai-preflight) | Checks whether a server is ready for a private AI stack, estimates which model sizes fit and writes a report for the customer |
+| [System Debug Tool](https://github.com/mohsenshokrollahi/system-debug-tool) | Summarizes logs and asks a local AI model for the likely cause, after removing secrets |
 | [StarlingX Cluster Health Check](https://github.com/mohsenshokrollahi/StarlingX-Cluster-Health-Check-Script) | Python tool that checks a StarlingX cluster over SSH (Ceph, Kubernetes, subclouds, system resources) and can save an HTML report |
 | [Private AI Platform on Kubernetes](https://github.com/mohsenshokrollahi/Private-AI-platform-running-on-Ubuntu-with-Kubernetes) | Guide to self-hosted LLMs on k3s with the NVIDIA GPU Operator, Ollama and Open WebUI |
 | [Ubuntu Deployment with PXE and Ansible](https://github.com/mohsenshokrollahi/Linux_Deployment_PXE_Ansible_auto) | Network boot and post-install configuration, designed for a 50-server rollout |
